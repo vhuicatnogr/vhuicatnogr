@@ -16,8 +16,11 @@ Year 9 student at Harrow who writes code for fun, experiments with tools and gam
 
 When I'm away from my editor or terminal, you'll usually find me playing:
 - **VALORANT**
+- **VALORANT Mobile**
 - **Minecraft**
 - **PUBG Mobile**
+- **Honor of Kings**
+- **A bit of Roblox**
 
 ---
 
