@@ -2,6 +2,8 @@
 
 Former **BISZ** student, currently studying at **Harrow International School Hong Kong**. I spend most of my free time coding, building projects, and gaming.
 
+[![Email](https://img.shields.io/badge/Email-vhuicatnogr%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vhuicatnogr@gmail.com)
+
 ---
 
 ### 💻 Languages & Tech
@@ -26,6 +28,13 @@ Former **BISZ** student, currently studying at **Harrow International School Hon
 
 - **[PlayTools Plus](https://github.com/vhuicatnogr/Playtools-Plus)** — Enhanced version of PlayTools for PlayCover with improved keymapping and quality-of-life features.
 - **[lliu.fun](https://lliu.fun)** — Worked on development and features for the site.
+
+---
+
+### 🏆 Competitions
+
+- **Computer Science:** USACO, CSP-J/S, CCF GESP
+- **Mathematics:** AMC 8–12, AMO, SIMOC, SASMO, SMC
 
 ---
 
