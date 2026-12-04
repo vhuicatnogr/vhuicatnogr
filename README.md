@@ -1,31 +1,30 @@
-### Hi there, I'm Victor 👋
+# Hi there, I'm Victor 👋
 
-Year 9 student at Harrow who writes code for fun, experiments with tools and games, and occasionally clutches a round when I'm not staring at compiler errors.
-
----
-
-### 🛠️ Languages & Tech
-
-- **Core:** C++, C#, C, Python
-- **Web:** HTML, CSS, JavaScript, PHP (a bit)
-- **Apple / Mobile:** Swift (a bit)
+Former **BISZ** student, currently studying at **Harrow International School Hong Kong**. I spend most of my free time coding, building projects, and gaming.
 
 ---
 
-### 🎮 Games & Side Quests
+### 💻 Languages & Tech
 
-When I'm away from my editor or terminal, you'll usually find me playing:
-- **VALORANT**
-- **VALORANT Mobile**
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white) *(learning / a bit)*
+
+---
+
+### 🛠️ Experience & Contributions
+
+- **[lliu.fun](https://lliu.fun)** — Worked on development and features for the site.
+
+---
+
+### 🎮 Gaming
+
+- **VALORANT** & **VALORANT Mobile**
 - **Minecraft**
-- **PUBG Mobile**
-- **Honor of Kings**
-- **A bit of Roblox**
-
----
-
-### 💡 What I'm Into
-
-- Building small projects, scripts, and utilities just to see how things work
-- Learning new languages and frameworks by tinkering and breaking things
-- Problem-solving and writing code for the fun of it
+- **Roblox** *(a bit)*
