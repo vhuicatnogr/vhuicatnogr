@@ -1,4 +1,4 @@
-# Hi there 👋
+# Hi there👋
 
 Former **BISZ** student, currently studying at **Harrow International School Hong Kong**. I spend most of my free time coding, building projects, and gaming.
 
