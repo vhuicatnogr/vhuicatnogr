@@ -43,3 +43,5 @@ Former **BISZ** student, currently studying at **Harrow International School Hon
 - **VALORANT** & **VALORANT Mobile**
 - **Minecraft**
 - **Roblox** *(a bit)*
+
+(I suck at these so GPT wrote this)
